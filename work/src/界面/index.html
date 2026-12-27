@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' qrc:; img-src 'self' data: file:; style-src 'self' 'unsafe-inline'; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Codex 项目管理器</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="pages.css"><link rel="stylesheet" href="groups.css"><link rel="stylesheet" href="studio.css">
+<script src="qrc:///qtwebchannel/qwebchannel.js" defer></script><script src="icons.js" defer></script><script src="app.js" defer></script><script src="pages.js" defer></script><script src="groups.js" defer></script><script src="connect.js" defer></script><script src="desk.js" defer></script><script src="probe.js" defer></script><script src="events.js" defer></script></head>
+<body>
+<aside id="side"><div class="brand drag"><img src="mark.svg" alt=""><div><strong>Codex 项目管理器</strong><small>项目与对话</small></div></div>
+<button class="primary" id="create" data-a="newProject" title="在 Codex 中打开新聊天  Ctrl + N" disabled>新建项目</button>
+<div id="probeBar"><button id="probeInfo" data-a="probeInfo" title="查看来源、题面和本次队列回执" disabled>指纹三题</button><button id="answerTab" data-a="probeSheets" title="显示已保留的原题页，不重复发题" aria-label="显示答题页" hidden></button><button id="probeToggle" role="switch" aria-label="自动发送指纹三题" aria-checked="false" data-a="probeToggle" disabled></button></div>
+<nav id="nav"></nav><div id="lower"></div></aside>
+<main><header id="top" class="drag"><div id="breadcrumb"></div>
+<label class="search"><span id="magnifier"></span><input id="search" type="search" autocomplete="off" placeholder="搜索项目、对话或成果…"><kbd>Ctrl K</kbd></label>
+<button id="sync" class="tool" data-a="scan" title="重新扫描  F5"></button><button id="add" class="tool" data-a="add" title="收录已有的本地项目"></button>
+<div id="windowButtons"></div></header>
+<div id="progress" hidden></div>
+<div id="scroll"><section id="content"><div class="loading"><img src="mark.svg"><h2>正在打开项目库</h2><p>读取本机的项目和会话记录</p><div class="loadbar"><i></i></div></div></section></div></main>
+<div id="selection" hidden></div><div id="popover" hidden></div><div id="veil" hidden><section id="modal"></section></div><div id="toast" hidden></div><div id="border"></div>
+</body></html>
